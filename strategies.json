@@ -1,0 +1,9 @@
+{
+  "www.optioncarriere.com": "requests",
+  "www.adecco.fr": "requests",
+  "www.monster.fr": "requests",
+  "candidat.pole-emploi.fr": "cloudscraper",
+  "www.leboncoin.fr": "requests",
+  "fr.jooble.org": "cloudscraper",
+  "fr.indeed.com": "cloudscraper"
+}
